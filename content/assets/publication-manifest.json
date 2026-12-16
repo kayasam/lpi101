@@ -100,7 +100,7 @@
       "key": "lpi101/17-expressions-regulieres",
       "title": "17. Rechercher avec les expressions régulières",
       "tp": true,
-      "correction": false
+      "correction": true
     },
     {
       "key": "lpi101/18-editeurs-texte",
@@ -172,7 +172,7 @@
       "key": "lpi101/29-integrite-maintenance",
       "title": "29. Vérifier et entretenir les systèmes de fichiers",
       "tp": true,
-      "correction": false
+      "correction": true
     },
     {
       "key": "lpi101/30-paquets-debian",
@@ -232,7 +232,7 @@
       "key": "lpi101/39-ssh",
       "title": "39. Se connecter à distance avec SSH",
       "tp": true,
-      "correction": false
+      "correction": true
     },
     {
       "key": "complements/01-acl",
@@ -322,9 +322,9 @@
       "correctionKey": "lpi101/17-expressions-regulieres/tp-corrigev2",
       "downloadStem": "17-expressions-regulieres",
       "track": "lpi101",
-      "correction": false,
+      "correction": true,
       "offlineTP": "cours/17-expressions-regulieres/tp/tp-04-flux-filtres-regex.md",
-      "offlineCorrection": null
+      "offlineCorrection": "cours/17-expressions-regulieres/tp/tp-04-flux-filtres-regex-correction.md"
     },
     {
       "key": "lpi101/18-editeurs-texte/tp",
@@ -376,9 +376,9 @@
       "correctionKey": "lpi101/29-integrite-maintenance/tp-corrigev2",
       "downloadStem": "29-integrite-maintenance",
       "track": "lpi101",
-      "correction": false,
+      "correction": true,
       "offlineTP": "cours/29-integrite-maintenance/tp/tp-08-stockage.md",
-      "offlineCorrection": null
+      "offlineCorrection": "cours/29-integrite-maintenance/tp/tp-08-stockage-correction.md"
     },
     {
       "key": "lpi101/32-bibliotheques/tp",
@@ -403,9 +403,9 @@
       "correctionKey": "lpi101/39-ssh/tp-corrigev2",
       "downloadStem": "39-ssh",
       "track": "lpi101",
-      "correction": false,
+      "correction": true,
       "offlineTP": "cours/39-ssh/tp/tp-11-ssh.md",
-      "offlineCorrection": null
+      "offlineCorrection": "cours/39-ssh/tp/tp-11-ssh-correction.md"
     },
     {
       "key": "complements/01-acl/tp",
@@ -439,13 +439,16 @@
     "lpi101/09-lire-fichiers/tp",
     "lpi101/12-liens/tp",
     "lpi101/14-environnement-shell/tp",
+    "lpi101/17-expressions-regulieres/tp",
     "lpi101/18-editeurs-texte/tp",
     "lpi101/20-permissions/tp",
     "lpi101/21-umask-bits-speciaux/tp",
     "lpi101/23-priorites/tp",
     "lpi101/27-montage-fstab/tp",
+    "lpi101/29-integrite-maintenance/tp",
     "lpi101/32-bibliotheques/tp",
     "lpi101/38-grub-recuperation/tp",
+    "lpi101/39-ssh/tp",
     "complements/01-acl/tp",
     "complements/02-lvm/tp",
     "complements/05-scripts-utilitaires/tp"

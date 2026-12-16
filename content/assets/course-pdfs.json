@@ -1,6 +1,6 @@
 {
   "pdf": "telechargements/cours-complets.pdf",
-  "pdfSha256": "600e1cae6f8245ca3a44f0aea898e6d6aa1829110e218d6ef274fd7079dca590",
+  "pdfSha256": "2007ab09aae292099750858593634baa5087d63bea7531db4b3c4efd6dfbaf9f",
   "chapters": [
     {
       "key": "lpi101/01-comprendre-gnu-linux",

@@ -66,3 +66,6 @@ sudo losetup "$DISQUE_TP"
 **D1.** Démonte la partition puis lance une vérification ext4 en lecture seule, sans réparation.
 
 **D2.** Retire l’entrée de laboratoire de fstab, désactive son swap et détache seulement son disque loop. Vérifie que l’entrée a disparu.
+
+
+[Afficher les corrections](https://kayasam.github.io/lpi101/lpi101/29-integrite-maintenance/tp-corrigev2)

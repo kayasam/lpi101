@@ -53,3 +53,6 @@ cd ~/lpi101-tp/tp11
 **C2.** Depuis le poste physique, comment adapter la première connexion ? Quelles informations changent ?
 
 **C3.** Retire seulement la clé publique de laboratoire d’authorized_keys et le fichier temporaire transféré.
+
+
+[Afficher les corrections](https://kayasam.github.io/lpi101/lpi101/39-ssh/tp-corrigev2)

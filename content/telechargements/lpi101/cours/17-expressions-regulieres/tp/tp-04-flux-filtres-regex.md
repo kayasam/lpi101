@@ -63,3 +63,6 @@ EOF
 **C2.** Remplace `ouvert` par `a_traiter` à l’affichage, sans modifier le fichier source. Vérifie ensuite que le fichier contient toujours `ouvert`.
 
 **C3.** Transmets les deux noms `sortie.txt` et `erreurs.txt` à `wc -l` avec xargs. Quel est son rôle par rapport au tube ?
+
+
+[Afficher les corrections](https://kayasam.github.io/lpi101/lpi101/17-expressions-regulieres/tp-corrigev2)
