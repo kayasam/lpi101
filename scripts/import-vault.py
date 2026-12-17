@@ -73,6 +73,12 @@ for p,name in declared.items():
  text=convert(data.decode('utf-8-sig'),p);target=SOURCE/name;target.parent.mkdir(parents=True,exist_ok=True)
  target.write_text(text,encoding='utf-8')
  assert hashlib.sha256(p.read_bytes()).hexdigest()==fingerprints[name]
+# Interactive HTML companions are copied verbatim (no Markdown conversion).
+for track in site['tracks']:
+ for chapter in track['chapters']:
+  if 'html' in chapter:
+   p=(VAULT/chapter['html']).resolve();data=p.read_bytes();fingerprints[chapter['html']]=hashlib.sha256(data).hexdigest()
+   target=SOURCE/chapter['html'];target.parent.mkdir(parents=True,exist_ok=True);target.write_bytes(data)
 (ROOT/'.quartz-cache').mkdir(exist_ok=True)
 (ROOT/'.quartz-cache/import-manifest.json').write_text(json.dumps({'documents':len(declared),'sourceSha256':fingerprints,'privateCorrections':len(private),'drawings':list(schemas.values())},ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
 print(f'Import : {len(declared)} documents déclarés ; {len(private)} corrections privées conservées hors publication ; coffre inchangé.')

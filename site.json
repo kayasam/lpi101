@@ -196,6 +196,7 @@
         {
           "slug": "40-revision-examen-blanc",
           "course": "cours/40-revision-examen-blanc/40-revision-examen-blanc.md",
+          "html": "cours/40-revision-examen-blanc/examens/examens-blancs.html",
           "tp": "cours/40-revision-examen-blanc/tp/tp-15-examen-blanc.md",
           "correction": "cours/40-revision-examen-blanc/tp/tp-15-examen-blanc-correction.md"
         }
