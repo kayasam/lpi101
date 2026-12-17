@@ -9,7 +9,7 @@
     {
       "id": "lpi101",
       "title": "LPI 101",
-      "description": "39 chapitres pour découvrir Linux et pratiquer progressivement sur Debian.",
+      "description": "40 chapitres pour découvrir Linux, pratiquer progressivement sur Debian et s’entraîner à l’examen.",
       "chapters": [
         {
           "slug": "01-comprendre-gnu-linux",
@@ -192,6 +192,12 @@
           "course": "cours/39-ssh/39-ssh.md",
           "tp": "cours/39-ssh/tp/tp-11-ssh.md",
           "correction": "cours/39-ssh/tp/tp-11-ssh-correction.md"
+        },
+        {
+          "slug": "40-revision-examen-blanc",
+          "course": "cours/40-revision-examen-blanc/40-revision-examen-blanc.md",
+          "tp": "cours/40-revision-examen-blanc/tp/tp-15-examen-blanc.md",
+          "correction": "cours/40-revision-examen-blanc/tp/tp-15-examen-blanc-correction.md"
         }
       ]
     },

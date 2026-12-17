@@ -235,6 +235,12 @@
       "correction": true
     },
     {
+      "key": "lpi101/40-revision-examen-blanc",
+      "title": "40. Réviser et passer un examen blanc",
+      "tp": true,
+      "correction": true
+    },
+    {
       "key": "complements/01-acl",
       "title": "C01. Donner des droits précis avec les ACL",
       "tp": true,
@@ -408,6 +414,15 @@
       "offlineCorrection": "cours/39-ssh/tp/tp-11-ssh-correction.md"
     },
     {
+      "key": "lpi101/40-revision-examen-blanc/tp",
+      "correctionKey": "lpi101/40-revision-examen-blanc/tp-corrigev2",
+      "downloadStem": "40-revision-examen-blanc",
+      "track": "lpi101",
+      "correction": true,
+      "offlineTP": "cours/40-revision-examen-blanc/tp/tp-15-examen-blanc.md",
+      "offlineCorrection": "cours/40-revision-examen-blanc/tp/tp-15-examen-blanc-correction.md"
+    },
+    {
       "key": "complements/01-acl/tp",
       "correctionKey": "complements/01-acl/tp-corrigev2",
       "downloadStem": "01-acl",
@@ -449,6 +464,7 @@
     "lpi101/32-bibliotheques/tp",
     "lpi101/38-grub-recuperation/tp",
     "lpi101/39-ssh/tp",
+    "lpi101/40-revision-examen-blanc/tp",
     "complements/01-acl/tp",
     "complements/02-lvm/tp",
     "complements/05-scripts-utilitaires/tp"

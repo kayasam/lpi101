@@ -1,6 +1,6 @@
 {
   "pdf": "telechargements/cours-complets.pdf",
-  "pdfSha256": "2007ab09aae292099750858593634baa5087d63bea7531db4b3c4efd6dfbaf9f",
+  "pdfSha256": "0d6e0766abb17550a1b8dac9adfb28d5bf38ca301d6f8a33a751cac470e4d2f5",
   "chapters": [
     {
       "key": "lpi101/01-comprendre-gnu-linux",
@@ -315,12 +315,20 @@
       "startPage": 140
     },
     {
+      "key": "lpi101/40-revision-examen-blanc",
+      "title": "40. Réviser et passer un examen blanc",
+      "href": "https://kayasam.github.io/lpi101/lpi101/40-revision-examen-blanc/",
+      "download": "telechargements/lpi101/cours/40-revision-examen-blanc/40-revision-examen-blanc.md",
+      "sourceSha256": "ea1b5c2164692a8f96e9570692193b6b634df911420d38ed755e020c61632827",
+      "startPage": 145
+    },
+    {
       "key": "complements/01-acl",
       "title": "C01. Donner des droits précis avec les ACL",
       "href": "https://kayasam.github.io/lpi101/complements/01-acl/",
       "download": "telechargements/complements/complements/c01-acl/c01-acl.md",
       "sourceSha256": "f87bea970a4ffeef1383adebe14ccc7a6b0171c88c9cc3e9bd4908682f686fff",
-      "startPage": 145
+      "startPage": 151
     },
     {
       "key": "complements/02-lvm",
@@ -328,7 +336,7 @@
       "href": "https://kayasam.github.io/lpi101/complements/02-lvm/",
       "download": "telechargements/complements/complements/c02-lvm/c02-lvm.md",
       "sourceSha256": "30579da43f23debb26f2bb2a23f9dbed3712972e024398b25211d67499c87afe",
-      "startPage": 148
+      "startPage": 154
     },
     {
       "key": "complements/03-premiers-scripts",
@@ -336,7 +344,7 @@
       "href": "https://kayasam.github.io/lpi101/complements/03-premiers-scripts/",
       "download": "telechargements/complements/complements/c03-premiers-scripts/c03-premiers-scripts.md",
       "sourceSha256": "0d828f9fa22e5f62544136e978bb2bd27b528f2deb20d9d2fdd991ce42127f8b",
-      "startPage": 152
+      "startPage": 158
     },
     {
       "key": "complements/04-conditions-boucles",
@@ -344,7 +352,7 @@
       "href": "https://kayasam.github.io/lpi101/complements/04-conditions-boucles/",
       "download": "telechargements/complements/complements/c04-conditions-boucles/c04-conditions-boucles.md",
       "sourceSha256": "5af0fa60c2f34e190c796c26755bfcc470d3d69bced976e1743dc3d1229acf83",
-      "startPage": 154
+      "startPage": 160
     },
     {
       "key": "complements/05-scripts-utilitaires",
@@ -352,7 +360,7 @@
       "href": "https://kayasam.github.io/lpi101/complements/05-scripts-utilitaires/",
       "download": "telechargements/complements/complements/c05-scripts-utilitaires/c05-scripts-utilitaires.md",
       "sourceSha256": "fea5931cd5e7979490280be088df7c213d69e75c1f21e18a7e187de408fc7ff3",
-      "startPage": 156
+      "startPage": 162
     },
     {
       "key": "complements/06-wsl",
@@ -360,7 +368,7 @@
       "href": "https://kayasam.github.io/lpi101/complements/06-wsl/",
       "download": "telechargements/complements/complements/c06-wsl/c06-wsl.md",
       "sourceSha256": "83d0896ddbf9404607d684ef5501be9a9956dabe697509ce37351c81b6b5b243",
-      "startPage": 157
+      "startPage": 163
     },
     {
       "key": "complements/07-cloud-init",
@@ -368,7 +376,7 @@
       "href": "https://kayasam.github.io/lpi101/complements/07-cloud-init/",
       "download": "telechargements/complements/complements/c07-cloud-init/c07-cloud-init.md",
       "sourceSha256": "35cc66b63e3897125de1d23904f56b0ee7d0493d56fafc49081e22834514f334",
-      "startPage": 162
+      "startPage": 168
     },
     {
       "key": "complements/08-personnaliser-terminal",
@@ -376,7 +384,7 @@
       "href": "https://kayasam.github.io/lpi101/complements/08-personnaliser-terminal/",
       "download": "telechargements/complements/complements/c08-personnaliser-terminal/c08-personnaliser-terminal.md",
       "sourceSha256": "1714f02aea4ddaa27ec646cc0cc64d30a58cbb05bd18a459de9dc733782a16e4",
-      "startPage": 167
+      "startPage": 173
     },
     {
       "key": "complements/09-reperes-certification",
@@ -384,7 +392,7 @@
       "href": "https://kayasam.github.io/lpi101/complements/09-reperes-certification/",
       "download": "telechargements/complements/complements/c09-reperes-certification/c09-reperes-certification.md",
       "sourceSha256": "6476b43e0de143e934babcd628d8e198acc7b24004ab33ea3d1ceaad6fe1b458",
-      "startPage": 170
+      "startPage": 176
     }
   ]
 }
