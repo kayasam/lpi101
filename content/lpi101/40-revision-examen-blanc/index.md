@@ -21,7 +21,7 @@ title: "40. Réviser et passer un examen blanc"
 | nombre de questions | **60** |
 | durée | **90 minutes** |
 | score | de 200 à 800, réussite à **500** |
-| langues | dont le français (traduction parfois approximative : l'anglais reste disponible) |
+| langues | anglais, allemand, japonais, portugais (Brésil), chinois, espagnol |
 | lieu | centre Pearson VUE ou en ligne (surveillé par webcam) |
 | validité | 5 ans ; LPIC-1 = 101 **et** 102 |
 

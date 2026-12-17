@@ -1,6 +1,6 @@
 {
   "pdf": "telechargements/cours-complets.pdf",
-  "pdfSha256": "0d6e0766abb17550a1b8dac9adfb28d5bf38ca301d6f8a33a751cac470e4d2f5",
+  "pdfSha256": "5a7046457626e3f41ee603ae73449b98dbd58ca569135f29d96bced69e1be8f9",
   "chapters": [
     {
       "key": "lpi101/01-comprendre-gnu-linux",
@@ -319,7 +319,7 @@
       "title": "40. Réviser et passer un examen blanc",
       "href": "https://kayasam.github.io/lpi101/lpi101/40-revision-examen-blanc/",
       "download": "telechargements/lpi101/cours/40-revision-examen-blanc/40-revision-examen-blanc.md",
-      "sourceSha256": "ea1b5c2164692a8f96e9570692193b6b634df911420d38ed755e020c61632827",
+      "sourceSha256": "857eb79096c02cb7b5d95d36931698ec9307d656b98c742cffb92164dfc2357b",
       "startPage": 145
     },
     {
